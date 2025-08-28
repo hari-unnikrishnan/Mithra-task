@@ -1,0 +1,16 @@
+first in useing for wife frame in certing and second developemet but in useing main 
+ HTML + CSS + JS + Bootstrap code but tailored for an Induction demo display (instead of “Guardian Companion Demo”).
+
+For induction, the design usually needs:
+
+A hero section introducing the program (welcome screen).
+
+Agenda / Schedule cards or timeline.
+
+Speakers / Trainers section with names & images.
+
+Maybe a carousel for highlights.
+
+A footer with contact details. 
+
+and for adding git clouit useing for git add for files
