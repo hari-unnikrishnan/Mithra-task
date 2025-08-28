@@ -1,0 +1,27 @@
+
+    :root{
+      --rk-leaf:#2e7d32;
+      --rk-rain:#1e88e5;
+      --rk-sun:#ef6c00;
+      --rk-soil:#6d4c41;
+      --rk-gold:#c49a2c;
+    }
+    body{background: #f6fbf6;}
+    .rk-hero{background: linear-gradient(135deg,#f0fff4 0%,#e6f4ff 100%);}    
+    /* Guardian Widget */
+    .guardian{position: fixed; bottom: 1rem; right: 1rem; z-index: 1080;}
+    .guardian-card{width: 290px; border: 0; border-radius: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,.08);}    
+    .guardian-avatar{width:72px;height:72px; border-radius: 50%; display: grid; place-items: center; font-size: 40px; font-weight: 700; color: #fff; box-shadow: 0 6px 16px rgba(0,0,0,.2);}    
+    .guardian-badge{position:absolute; top:-6px; right:-6px;}
+    .chip{font-size:.8rem; padding:.25rem .5rem; border-radius: 999px; background: #eef7ee; color: var(--rk-leaf);}
+    .stage-icon{font-size:1.1rem;}
+    .rk-card{border:0;border-radius:1rem;box-shadow:0 10px 30px rgba(0,0,0,.06);}   
+    .rk-card .card-header{background:transparent;}
+    .progress{height: 10px;}
+    .rk-pill{border-radius:999px}
+    .rk-muted{color:#557;
+    }
+    .rk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+    .rk-qr{width:140px;height:140px;border:6px dashed #cfd8dc;border-radius:1rem;display:grid;place-items:center}
+    .rk-legend i{width:1.2rem;display:inline-block}
+    .cursor-pointer{cursor:pointer}
